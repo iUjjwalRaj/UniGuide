@@ -1,0 +1,25 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Generated runtime vector database & temporary caches
+storage/chroma_db/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
